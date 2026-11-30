@@ -1,0 +1,10 @@
+﻿slot,slot_en,count,note
+武器,weapon,1,各职业可用武器类型不同
+上衣,coat,1,防具，影响防御与属性
+下装,pants,1,防具
+头肩,shoulder,1,防具
+腰带,belt,1,防具
+鞋,shoes,1,防具，部分影响移速
+手镯,bracelet,1,首饰
+项链,necklace,1,首饰
+戒指,ring,1,首饰
