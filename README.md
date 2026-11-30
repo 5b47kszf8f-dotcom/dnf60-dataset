@@ -8,11 +8,11 @@
 
 | 文件 | 内容 | 行数口径 |
 |---|---|---|
-| `jobs.csv` | 五大职业系与各自转职分支 | 系 × 转职 |
-| `equip-slots.csv` | 装备部位与可穿戴件数 | 9 部位 |
-| `item-grades.csv` | 装备品级（颜色）与获取方式 | 5 档 |
-| `dungeon-regions.csv` | 副本区域与推荐等级段 | 8 区域 |
-| `materials.csv` | 常见材料与用途 | 常用清单 |
+| `data/jobs.csv` | 五大职业系与各自转职分支 | 系 × 转职 |
+| `data/equip-slots.csv` | 装备部位与可穿戴件数 | 9 部位 |
+| `data/item-grades.csv` | 装备品级（颜色）与获取方式 | 5 档 |
+| `data/dungeon-regions.csv` | 副本区域与推荐等级段 | 8 区域 |
+| `data/materials.csv` | 常见材料与用途 | 常用清单 |
 
 ## 字段说明
 
@@ -35,7 +35,7 @@
 - `tradeable` 是否可交易
 
 **dungeon-regions.csv**
-- `region` 区域名Z
+- `region` 区域名
 - `level_range` 推荐等级段
 - `note` 说明
 
