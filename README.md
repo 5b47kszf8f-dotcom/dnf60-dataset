@@ -1,5 +1,9 @@
 # DNF 60 版本资料数据集
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Release](https://img.shields.io/github/v/release/5b47kszf8f-dotcom/dnf60-dataset?label=release)](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases)
+[![Source](https://img.shields.io/badge/source-dnf2028.cn-blue)](https://dnf2028.cn/)
+
 以国服 2008–2009 年「60 级封顶」版本为基准整理的公开结构化数据，用于查询、二次整理与引用。
 
 数据由 [dnf2028.cn（DNF60版本资料百科）](https://dnf2028.cn/) 整理校对，随站内资料更新同步修订。
@@ -69,6 +73,8 @@ family,job,role,release
 ```
 
 ## 使用与引用
+
+- 打包下载：Releases 中的 `dnf60-dataset-v1.0.zip`（含 5 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
 
 - 许可：CC BY 4.0，可自由使用与再分发，需注明来源。
 - 引用格式：`数据来源：dnf2028.cn（DNF60版本资料百科）`
