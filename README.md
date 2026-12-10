@@ -2,11 +2,12 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Release](https://img.shields.io/github/v/release/5b47kszf8f-dotcom/dnf60-dataset?label=release)](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases)
+[![DOI](https://img.shields.io/badge/DOI-10.57760%2Fsciencedb.01e9d-blue)](https://doi.org/10.57760/sciencedb.01e9d)
 [![Source](https://img.shields.io/badge/source-dnf2028.cn-blue)](https://dnf2028.cn/)
 
 以国服 2008–2009 年「60 级封顶」版本为基准整理的公开结构化数据，用于查询、二次整理与引用。
 
-数据由 [dnf2028.cn（DNF60版本资料百科）](https://dnf2028.cn/) 整理校对，随站内资料更新同步修订。
+数据由 [dnf2028.cn（DNF60版本资料百科）](https://dnf2028.cn/) 整理校对，随站内资料更新同步修订。数据集已在**中国科学院科学数据银行（ScienceDB）**登记，拥有可长期引用的 DOI 与 CSTR 标识。
 
 ## 数据来源与相关站点
 
@@ -72,17 +73,44 @@ family,job,role,release
 圣职者,圣骑士,近战物理,首发
 ```
 
+## 引用标识（DOI / CSTR）
+
+数据集已提交至 ScienceDB（中国科学院科学数据银行，v1 版本，2026-12），获得长期标识：
+
+| 标识 | 值 | 说明 |
+|---|---|---|
+| DOI | [`10.57760/sciencedb.01e9d`](https://doi.org/10.57760/sciencedb.01e9d) | 数据仓储注册号，优先级最高的引用标识 |
+| CSTR | [`31253.11.sciencedb.01e9d`](https://cstr.cn/31253.11.sciencedb.01e9d) | 中国科技资源标识，用于国内科技资源体系 |
+| 数据包 | [`dnf60-dataset-v1.0.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.0-2026-11/dnf60-dataset-v1.0.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
+
+> 审核状态：ScienceDB 策展人形式审核为 1–2 个工作日，审核通过后 DOI 由「未注册」转为正式解析。若引用时 DOI 尚未生效，可直接使用上面的 GitHub Release 直链。
+
+**推荐引用格式（中文）**
+
+```
+dnf2028.cn. DNF 60 版本静态数据集：职业、装备部位、品级、副本区域与材料 [DS/OL].
+    Science Data Bank, 2026. DOI: 10.57760/sciencedb.01e9d. CSTR: 31253.11.sciencedb.01e9d.
+```
+
+**Recommended citation (English)**
+
+```
+dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
+    Dungeon Regions and Materials [DS/OL]. Science Data Bank, 2026.
+    DOI: 10.57760/sciencedb.01e9d. CSTR: 31253.11.sciencedb.01e9d.
+```
+
 ## 使用与引用
 
 - 打包下载：Releases 中的 `dnf60-dataset-v1.0.zip`（含 5 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
-
 - 许可：CC BY 4.0，可自由使用与再分发，需注明来源。
-- 引用格式：`数据来源：dnf2028.cn（DNF60版本资料百科）`
+- 引用：优先引用上述 DOI / CSTR；未正式引用时，至少注明 `数据来源：dnf2028.cn（DNF60版本资料百科）`。
 - 等级区间与掉落口径以 60 级封顶版本为准，不含后期版本改版内容。
 
 ## 更新记录
 
 - 2026-11-30：首次发布，收录 5 个基础表（职业 / 装备部位 / 品级 / 副本区域 / 材料）。
+- 2026-12-10：补充 DOI / CSTR 引用标识与双语引用格式。
 
 ## 说明
 
