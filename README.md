@@ -9,6 +9,24 @@
 
 数据由 [dnf2028.cn（DNF60版本资料百科）](https://dnf2028.cn/) 整理校对，随站内资料更新同步修订。数据集已在**中国科学院科学数据银行（ScienceDB）**登记，拥有可长期引用的 DOI 与 CSTR 标识。
 
+## Wiki 与讨论区
+
+仓库里放的是表，**怎么用、字段什么意思、口径边界在哪**放在 Wiki 里，按主题分了五页，侧边栏可直接进：
+
+| 页面 | 内容 |
+|---|---|
+| [Wiki 首页](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki) | 索引与一句话口径 |
+| [DNF60 职业与转职](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki/dnf60-zhiye-zhuanzhi) | 五系 20 个转职、定位、觉醒名 |
+| [DNF60 装备与品级](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki/dnf60-zhuangbei-pinji) | 9 部位、5 品级、8 区域、常用材料 |
+| [DNF70 职业觉醒](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki/dnf70-zhiye-juexing) | 五系 19 转职、觉醒名、甲种、投入优先级 |
+| [DNF70 练级与异界](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki/dnf70-lianji-yijie) | 四段路线、地图三层、异界门槛 |
+| [引用与许可](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/wiki/shuju-yinyong) | DOI/CSTR、CC BY 4.0、校验、不收哪些数据 |
+
+讨论区开了 Q&A 与 General 两个分类，缺字段、想补表（任务链、公会本、附魔词条）在讨论区提，能核实的会补进仓库：
+
+- [数据集 12 张表怎么用（字段与引用）](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/discussions/1)
+- [70 版本表补齐说明](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/discussions/2)
+
 ## 数据来源与相关站点
 
 同一套 60 版本资料按用途分成三个站点，内容不重复，可按需要取用：
