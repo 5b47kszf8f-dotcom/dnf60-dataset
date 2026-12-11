@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DNF60/70版本资料数据集 · 职业装备副本材料（CSV）</title>
-<meta name="description" content="DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、材料与版本对照，CSV 格式，CC BY 4.0，可自由引用。由 dnf2028.cn 整理校对。">
+<meta name="description" content="DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、材料，共五张 CSV 表，CC BY 4.0 可自由引用。按主题分为职业、装备、副本、版本对照四个分册页。由 dnf2028.cn 整理校对。">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/">
 <style>
 :root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
 *{box-sizing:border-box}
@@ -23,6 +24,11 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;verti
 th{color:var(--gold);font-weight:600;white-space:nowrap}
 code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
 ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
 .sites{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:720px){.sites{grid-template-columns:1fr 1fr 1fr}}
 .site{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
@@ -36,16 +42,25 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
 <h1>DNF60/70版本资料数据集</h1>
 <p class="lead">以国服「60 级封顶」（2008–2009）与「70 级封顶」两个怀旧版本为基准，整理的公开结构化数据。字段可枚举、可核对，全部为 CSV，遵循 CC BY 4.0。</p>
 
+<h2>按主题查看数据集</h2>
+<p>五张表按主题拆成四页，每页给出一张或两张完整数据表，并附该主题对应的站内资料：</p>
+<div class="pages">
+  <div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>五大职业系、20 个转职分支的定位与特点（jobs.csv）</span></div>
+  <div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>9 个装备部位、5 个品级的获取方式与可交易性（equip-slots.csv、item-grades.csv）</span></div>
+  <div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>8 段副本区域与推荐等级、8 种常见材料用途（dungeon-regions.csv、materials.csv）</span></div>
+  <div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>哪些字段两版通用、哪些必须按版本取数</span></div>
+</div>
+
 <h2>数据集内容</h2>
 <div class="card">
 <table>
-<thead><tr><th>文件</th><th>内容</th><th>行数</th></tr></thead>
+<thead><tr><th>文件</th><th>内容</th><th>行数</th><th>分册页</th></tr></thead>
 <tbody>
-<tr><td><code>data/jobs.csv</code></td><td>五大职业系与各自转职分支</td><td>20</td></tr>
-<tr><td><code>data/equip-slots.csv</code></td><td>装备部位与可穿戴件数</td><td>9</td></tr>
-<tr><td><code>data/item-grades.csv</code></td><td>装备品级（颜色）与获取方式</td><td>5</td></tr>
-<tr><td><code>data/dungeon-regions.csv</code></td><td>副本区域与推荐等级段</td><td>8</td></tr>
-<tr><td><code>data/materials.csv</code></td><td>常见材料与用途</td><td>8</td></tr>
+<tr><td><code>data/jobs.csv</code></td><td>五大职业系与各自转职分支</td><td>20</td><td><a href="./dnf60-zhiye.html">职业</a></td></tr>
+<tr><td><code>data/equip-slots.csv</code></td><td>装备部位与可穿戴件数</td><td>9</td><td><a href="./dnf60-zhuangbei.html">装备</a></td></tr>
+<tr><td><code>data/item-grades.csv</code></td><td>装备品级（颜色）与获取方式</td><td>5</td><td><a href="./dnf60-zhuangbei.html">装备</a></td></tr>
+<tr><td><code>data/dungeon-regions.csv</code></td><td>副本区域与推荐等级段</td><td>8</td><td><a href="./dnf60-fuben.html">副本</a></td></tr>
+<tr><td><code>data/materials.csv</code></td><td>常见材料与用途</td><td>8</td><td><a href="./dnf60-fuben.html">副本</a></td></tr>
 </tbody>
 </table>
 </div>
