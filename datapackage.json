@@ -1,16 +1,23 @@
 {
   "name": "dnf60-dataset",
   "title": "DNF60/70版本资料数据集",
-  "description": "DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、常见材料。",
+  "description": "DNF60与70版本公开结构化数据集：60 版职业转职、装备部位、品级、副本区域、常见材料；70 版职业觉醒、部位投入、品级分工、练级分段、地图层级、异界门槛与三副本。",
   "homepage": "https://dnf2028.cn/",
   "license": "CC-BY-4.0",
-  "version": "1.1",
+  "version": "1.2",
   "contributors": [{"title": "dnf2028.cn", "path": "https://dnf2028.cn/"}],
   "resources": [
     {"name": "jobs", "path": "data/jobs.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
     {"name": "equip-slots", "path": "data/equip-slots.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
     {"name": "item-grades", "path": "data/item-grades.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
     {"name": "dungeon-regions", "path": "data/dungeon-regions.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "materials", "path": "data/materials.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"}
+    {"name": "materials", "path": "data/materials.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "jobs70", "path": "data/jobs70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip70-slots", "path": "data/equip70-slots.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip70-grades", "path": "data/equip70-grades.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "leveling70", "path": "data/leveling70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "maps70-layers", "path": "data/maps70-layers.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "otherworld-threshold70", "path": "data/otherworld-threshold70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "dungeon70", "path": "data/dungeon70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"}
   ]
 }
