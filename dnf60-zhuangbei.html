@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF60版本装备部位与品级数据集：9个部位5个品级（CSV）</title>
+<meta name="description" content="DNF60版本装备部位（武器、上衣、下装、头肩、腰带、鞋、手镯、项链、戒指）与品级颜色（白蓝紫粉橙）的结构化数据表，含获取方式与可交易性，CSV CC BY 4.0。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhuangbei.html">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.crumb{font-size:14px;color:var(--dim);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="./">DNF60/70版本资料数据集</a> · 装备部位与品级</p>
+<h1>DNF60版本装备部位与品级数据集</h1>
+<p class="lead">两张表：一是装备部位与可穿戴件数，二是品级颜色与获取方式、可交易性。品级按 60 版本口径：白（普通）、蓝（高级）、紫（稀有）、粉（神器）、橙（史诗），其中史诗在 60 版本数量极少且不可交易。</p>
+<p>数据文件：<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip-slots.csv">https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip-slots.csv</a>（也可整包下载 Releases）</p>
+<h2>装备部位（equip-slots.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>﻿slot</th>
+<th>slot_en</th>
+<th>count</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>武器</td><td>weapon</td><td>1</td><td>各职业可用武器类型不同</td></tr>
+<tr><td>上衣</td><td>coat</td><td>1</td><td>防具，影响防御与属性</td></tr>
+<tr><td>下装</td><td>pants</td><td>1</td><td>防具</td></tr>
+<tr><td>头肩</td><td>shoulder</td><td>1</td><td>防具</td></tr>
+<tr><td>腰带</td><td>belt</td><td>1</td><td>防具</td></tr>
+<tr><td>鞋</td><td>shoes</td><td>1</td><td>防具，部分影响移速</td></tr>
+<tr><td>手镯</td><td>bracelet</td><td>1</td><td>首饰</td></tr>
+<tr><td>项链</td><td>necklace</td><td>1</td><td>首饰</td></tr>
+<tr><td>戒指</td><td>ring</td><td>1</td><td>首饰</td></tr>
+</tbody></table></div>
+<h2>品级与获取方式（item-grades.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>﻿grade</th>
+<th>color</th>
+<th>source</th>
+<th>tradeable</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>普通</td><td>白色</td><td>商店购买/低等级副本</td><td>是</td><td>过渡装，无附加属性</td></tr>
+<tr><td>高级</td><td>蓝色</td><td>副本掉落/制作</td><td>是</td><td>日常主力，属性优于白装</td></tr>
+<tr><td>稀有</td><td>紫色</td><td>副本掉落/制作</td><td>是</td><td>中期主力，可强化</td></tr>
+<tr><td>神器</td><td>粉色</td><td>高难副本掉落</td><td>部分可交易</td><td>60版本稀有档，掉落即毕业</td></tr>
+<tr><td>史诗</td><td>橙色</td><td>特定副本/活动</td><td>否</td><td>数量极少，不可交易</td></tr>
+</tbody></table></div>
+<h2>相关站内资料</h2>
+<div class="card"><ul>
+<li><a href="https://dnf2028.cn/news/gear-index-60.html">60版本装备索引（dnf2028.cn）</a> — <span class="lead">按部位与品级查找装备的站内索引</span></li>
+<li><a href="https://dnf2028.cn/news/equip-slots-60.html">装备部位与可穿戴件数（dnf2028.cn）</a> — <span class="lead">部位对应的可穿戴件数与影响属性</span></li>
+<li><a href="https://dnf2028.cn/news/item-grade-color-60.html">装备品级与颜色（dnf2028.cn）</a> — <span class="lead">每个品级的获取方式与流通性</span></li>
+<li><a href="https://dnfdnf.cn/dataset/">dnfdnf.cn 数据集开放页</a> — <span class="lead">数据包直链、SHA256 与引用格式</span></li>
+</ul></div>
+<h2>其他数据集</h2>
+<div class="pages"><div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>职业与转职</span></div><div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>副本区域与材料</span></div><div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>60与70版本对照</span></div><div class="pg"><b><a href="./">全部数据集总览</a></b><span>首页：五张表与下载</span></div></div>
+<footer>
+<p>数据仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0 · 数据来源 dnf2028.cn</p>
+</footer>
+</div>
+</body>
+</html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DNF60版本装备部位与品级数据集","description":"DNF60版本装备部位（武器、上衣、下装、头肩、腰带、鞋、手镯、项链、戒指）与品级颜色（白蓝紫粉橙）的结构化数据表，含获取方式与可交易性，CSV CC BY 4.0。","url":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhuangbei.html","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"dnf2028.cn","url":"https://dnf2028.cn/"},"isAccessibleForFree":true,"keywords":["DNF60版本装备","装备品级","紫装","粉装","史诗装备","游戏数据集"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip-slots.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/item-grades.csv"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DNF60/70版本资料数据集","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/"},{"@type":"ListItem","position":2,"name":"装备部位与品级","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhuangbei.html"}]}
+</script>
