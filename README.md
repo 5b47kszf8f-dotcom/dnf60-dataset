@@ -139,7 +139,7 @@ family,job,role,release,note
 |---|---|---|
 | DOI | `10.57760/sciencedb.01e9d`（审核中，doi.org 暂未解析） | 数据仓储注册号，审核通过后转为正式解析 |
 | CSTR | [`31253.11.sciencedb.01e9d`](https://cstr.cn/31253.11.sciencedb.01e9d) | 中国科技资源标识，用于国内科技资源体系 |
-| 数据包 | [`dnf60-dataset-v1.0.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.0-2026-11/dnf60-dataset-v1.0.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
+| 数据包 | [`dnf60-dataset-v1.2.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.2-2026-12/dnf60-dataset-v1.2.zip) | 12 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
 
 > 审核状态：ScienceDB 策展人形式审核为 1–2 个工作日，审核通过后 DOI 由「未注册」转为正式解析。若引用时 DOI 尚未生效，可直接使用上面的 GitHub Release 直链。
 
@@ -160,7 +160,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 
 ## 使用与引用
 
-- 打包下载：Releases 中的 `dnf60-dataset-v1.0.zip`（含 5 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
+- 打包下载：Releases 中的 `dnf60-dataset-v1.2.zip`（含 12 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
 - 许可：CC BY 4.0，可自由使用与再分发，需注明来源。
 - 引用：优先引用上述 DOI / CSTR；未正式引用时，至少注明 `数据来源：dnf2028.cn（DNF60版本资料百科）`。
 - 等级区间与掉落口径以 60 级封顶版本为准，不含后期版本改版内容。
@@ -171,7 +171,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 - 2026-12-10：补充 DOI / CSTR 引用标识与双语引用格式。
 - 2026-12-10：修正「数据集一览」行数口径（jobs 20 条、材料 8 条），把数据示例改为 csv 真实内容，新增 CITATION.cff 与三站数据开放页入口。
 - 2026-12-11：Pages 拆为四张分册页（职业 / 装备 / 副本 / 版本对照），新增 sitemap.xml 与 robots.txt，并建立统一导航页 <https://5b47kszf8f-dotcom.github.io/>。
-- 2026-12-11：补齐 70 版本数据集，新增 7 张表（`jobs70` / `equip70-slots` / `equip70-grades` / `leveling70` / `maps70-layers` / `otherworld-threshold70` / `dungeon70`），Pages 增两张 70 版分册页（职业装备、练级异界），sitemap 扩到 7 条。
+- 2026-12-11：补齐 70 版本数据集，新增 7 张表（`jobs70` / `equip70-slots` / `equip70-grades` / `leveling70` / `maps70-layers` / `otherworld-threshold70` / `dungeon70`），Pages 增两张 70 版分册页（职业装备、练级异界），sitemap 扩到 7 条；整包升级为 `dnf60-dataset-v1.2.zip`（12 表）。
 
 ## 说明
 
