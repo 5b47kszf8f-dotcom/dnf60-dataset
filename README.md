@@ -1,11 +1,11 @@
-# DNF 60 版本资料数据集
+# DNF 60/70 版本资料数据集
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Release](https://img.shields.io/github/v/release/5b47kszf8f-dotcom/dnf60-dataset?label=release)](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases)
 [![Pages](https://img.shields.io/badge/pages-online-brightgreen)](https://5b47kszf8f-dotcom.github.io/dnf60-dataset/)
 [![Source](https://img.shields.io/badge/source-dnf2028.cn-blue)](https://dnf2028.cn/)
 
-以国服 2008–2009 年「60 级封顶」版本为基准整理的公开结构化数据，用于查询、二次整理与引用。
+以国服 2008–2009 年「60 级封顶」与 2011 年后的「70 级封顶」两个版本为基准整理的公开结构化数据，用于查询、二次整理与引用。60 版五张表打底，70 版另加五张表补齐职业觉醒、装备投入、练级分段与异界门槛。
 
 数据由 [dnf2028.cn（DNF60版本资料百科）](https://dnf2028.cn/) 整理校对，随站内资料更新同步修订。数据集已在**中国科学院科学数据银行（ScienceDB）**登记，拥有可长期引用的 DOI 与 CSTR 标识。
 
@@ -38,10 +38,17 @@
 | `data/item-grades.csv` | 装备品级（颜色）与获取方式 | 5 档 |
 | `data/dungeon-regions.csv` | 副本区域与推荐等级段 | 8 区域 |
 | `data/materials.csv` | 常见材料与用途 | 8 条常用材料 |
+| `data/jobs70.csv` | 70 版五系 19 转职、觉醒名与甲种 | 19 条 |
+| `data/equip70-slots.csv` | 70 版 9 部位的投入优先级与词条贡献 | 9 部位 |
+| `data/equip70-grades.csv` | 70 版 5 品级的分工、来源与停手线 | 5 档 |
+| `data/leveling70.csv` | 60–70 四段路线（重点 / 装备动作 / 提示） | 4 段 |
+| `data/maps70-layers.csv` | 地图三层：旧大陆 / 天界 / 异界 | 3 层 |
+| `data/otherworld-threshold70.csv` | 异界三项门槛：等级 / 抗魔值 / 门票次数 | 3 条 |
+| `data/dungeon70.csv` | 异界三副本难度次序与站位分工 | 3 副本 |
 
 ## 在线页面（Pages 分册）
 
-数据集按主题拆成四页，每页是一张完整数据表，并附该主题的详细资料入口：
+数据集按主题拆成六页，每页给出一到四张完整数据表，并附该主题的详细资料入口：
 
 | 分册页 | 内容 | 地址 |
 |---|---|---|
@@ -49,6 +56,8 @@
 | 装备部位与品级 | 9 部位、5 品级的获取方式与可交易性 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhuangbei.html> |
 | 副本区域与材料 | 8 段区域与推荐等级、8 种材料用途 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-fuben.html> |
 | 60 与 70 版本对照 | 哪些字段两版通用、哪些必须分版本取数 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/banben-duizhao.html> |
+| 70 版职业与装备 | 19 转职觉醒/甲种、9 部位优先级、5 品级分工 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-zhiye-zhuangbei.html> |
+| 70 版练级与异界 | 60–70 四段路线、地图三层、异界门槛与三副本 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-shengji-fuben.html> |
 
 统一导航页（三站与分册页的总入口）：<https://5b47kszf8f-dotcom.github.io/>
 
@@ -81,6 +90,30 @@
 - `name` 材料名
 - `usage` 用途
 - `source` 主要来源
+
+**jobs70.csv（70 版）**
+- `family` 职业系（含性别分支限定，如鬼剑士（男））
+- `job` 转职名称
+- `awakening` 觉醒后名称
+- `armor` 精通甲种（重甲 / 轻甲 / 布甲 / 皮甲 / 板甲）
+- `role` 定位
+- `note` 上手与表现说明
+
+**equip70-slots.csv / equip70-grades.csv（70 版）**
+- `slot`、`name` 部位或品级名称
+- `priority` 投入优先级（1 最高）
+- `contribution` 该部位提供的主要收益
+- `role_in_70` 该品级在 70 版中的实际用途
+- `source` 主要来源、`note` 停手线与换装提示
+
+**leveling70.csv（70 版）**
+- `stage` 段号（一至四）、`level_range` 等级区间
+- `focus` 该段重点、`gear_action` 装备动作、`tip` 疲劳与节奏提示
+
+**maps70-layers.csv / otherworld-threshold70.csv / dungeon70.csv（70 版）**
+- `layer` 地图层（旧大陆 / 天界 / 异界）、`level_range` 区间、`town_or_entry` 入口
+- `threshold` 异界门槛类型、`requirement` 具体要求、`note` 不达标的后果
+- `dungeon` 副本名、`difficulty_order` 难度次序、`mechanic` 机制要点、`team_focus` 四人分工
 
 ## 数据示例
 
@@ -138,6 +171,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 - 2026-12-10：补充 DOI / CSTR 引用标识与双语引用格式。
 - 2026-12-10：修正「数据集一览」行数口径（jobs 20 条、材料 8 条），把数据示例改为 csv 真实内容，新增 CITATION.cff 与三站数据开放页入口。
 - 2026-12-11：Pages 拆为四张分册页（职业 / 装备 / 副本 / 版本对照），新增 sitemap.xml 与 robots.txt，并建立统一导航页 <https://5b47kszf8f-dotcom.github.io/>。
+- 2026-12-11：补齐 70 版本数据集，新增 7 张表（`jobs70` / `equip70-slots` / `equip70-grades` / `leveling70` / `maps70-layers` / `otherworld-threshold70` / `dungeon70`），Pages 增两张 70 版分册页（职业装备、练级异界），sitemap 扩到 7 条。
 
 ## 说明
 
