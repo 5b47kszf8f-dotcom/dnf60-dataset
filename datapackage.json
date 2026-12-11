@@ -1,0 +1,16 @@
+{
+  "name": "dnf60-dataset",
+  "title": "DNF60/70版本资料数据集",
+  "description": "DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、常见材料。",
+  "homepage": "https://dnf2028.cn/",
+  "license": "CC-BY-4.0",
+  "version": "1.1",
+  "contributors": [{"title": "dnf2028.cn", "path": "https://dnf2028.cn/"}],
+  "resources": [
+    {"name": "jobs", "path": "data/jobs.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip-slots", "path": "data/equip-slots.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "item-grades", "path": "data/item-grades.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "dungeon-regions", "path": "data/dungeon-regions.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "materials", "path": "data/materials.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"}
+  ]
+}
