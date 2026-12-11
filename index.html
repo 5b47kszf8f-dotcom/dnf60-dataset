@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF60/70版本资料数据集 · 职业装备副本材料（CSV）</title>
+<meta name="description" content="DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、材料与版本对照，CSV 格式，CC BY 4.0，可自由引用。由 dnf2028.cn 整理校对。">
+<meta name="robots" content="index,follow">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:36px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.sites{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.sites{grid-template-columns:1fr 1fr 1fr}}
+.site{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.site b{display:block;color:#fff;margin-bottom:4px}
+.site span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>DNF60/70版本资料数据集</h1>
+<p class="lead">以国服「60 级封顶」（2008–2009）与「70 级封顶」两个怀旧版本为基准，整理的公开结构化数据。字段可枚举、可核对，全部为 CSV，遵循 CC BY 4.0。</p>
+
+<h2>数据集内容</h2>
+<div class="card">
+<table>
+<thead><tr><th>文件</th><th>内容</th><th>行数</th></tr></thead>
+<tbody>
+<tr><td><code>data/jobs.csv</code></td><td>五大职业系与各自转职分支</td><td>20</td></tr>
+<tr><td><code>data/equip-slots.csv</code></td><td>装备部位与可穿戴件数</td><td>9</td></tr>
+<tr><td><code>data/item-grades.csv</code></td><td>装备品级（颜色）与获取方式</td><td>5</td></tr>
+<tr><td><code>data/dungeon-regions.csv</code></td><td>副本区域与推荐等级段</td><td>8</td></tr>
+<tr><td><code>data/materials.csv</code></td><td>常见材料与用途</td><td>8</td></tr>
+</tbody>
+</table>
+</div>
+<p>字段说明、数据示例与引用格式见仓库 README；整包下载在 Releases 中提供，附 SHA256 校验文件。</p>
+
+<h2>同源站点（内容不重复）</h2>
+<p>同一套 60/70 版本资料按用途分成三个站点，可按需要取用：</p>
+<div class="sites">
+  <div class="site"><b><a href="https://dnf2028.cn/">dnf2028.cn 资料百科</a></b><span>DNF60/70 版本资料百科：职业、装备、副本、材料的静态数据，本数据集出处</span></div>
+  <div class="site"><b><a href="https://dnfdnf.cn/">dnfdnf.cn 怀旧服攻略</a></b><span>DNF 怀旧服攻略站：开荒路线、练级节奏、组队与打法</span></div>
+  <div class="site"><b><a href="https://dnf2026.cn/">dnf2026.cn 版本回忆</a></b><span>DNF 怀旧叙事：版本变迁、老玩家记忆、年代对比</span></div>
+</div>
+<p>三个站点各有一个数据开放页，写明数据包直链、SHA256 与引用格式：<a href="https://dnf2028.cn/dataset/">dnf2028.cn/dataset</a>、<a href="https://dnfdnf.cn/dataset/">dnfdnf.cn/dataset</a>、<a href="https://dnf2026.cn/dataset/">dnf2026.cn/dataset</a>。</p>
+
+<h2>引用方式</h2>
+<div class="card">
+<p><code>dnf2028.cn. DNF 60 版本静态数据集：职业、装备部位、品级、副本区域与材料 [DS/OL]. Science Data Bank, 2026.</code></p>
+<ul>
+<li>许可：CC BY 4.0，可自由使用与再分发，需注明来源</li>
+<li>引用：优先引用 ScienceDB 的 DOI / CSTR；未正式引用时至少注明「数据来源：dnf2028.cn（DNF60/70版本资料百科）」</li>
+<li>等级区间与掉落口径以 60 级封顶版本为准，70 版本相关内容单独标注</li>
+</ul>
+</div>
+
+<h2>说明</h2>
+<p>本数据集只收录「可枚举、可核对」的静态事实（职业、部位、品级、区域、材料），不含实时掉率、市场价格等易变数值——这类数值在不同服务器差异很大，写进数据集反而失真。发现错漏可在仓库提 Issue。</p>
+
+<footer>
+<p>仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0</p>
+</footer>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "DNF60/70版本资料数据集",
+  "description": "DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、常见材料，CSV 格式。",
+  "url": "https://5b47kszf8f-dotcom.github.io/dnf60-dataset/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {"@type": "Organization", "name": "dnf2028.cn", "url": "https://dnf2028.cn/"},
+  "isAccessibleForFree": true,
+  "keywords": ["DNF", "DNF60版本", "DNF70版本", "怀旧服", "游戏数据集"],
+  "distribution": [
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"}
+  ]
+}
+</script>
+</body>
+</html>
