@@ -123,6 +123,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 
 - 2026-11-30：首次发布，收录 5 个基础表（职业 / 装备部位 / 品级 / 副本区域 / 材料）。
 - 2026-12-10：补充 DOI / CSTR 引用标识与双语引用格式。
+- 2026-12-11：开启 GitHub Pages 在线阅读页，新增 frictionless datapackage.json，README 的 DOI 改为「审核中（doi.org 未解析）」如实标注；发布 v1.1 数据包。
 - 2026-12-10：修正「数据集一览」行数口径（jobs 20 条、材料 8 条），把数据示例改为 csv 真实内容，新增 CITATION.cff 与三站数据开放页入口。
 
 ## 说明
