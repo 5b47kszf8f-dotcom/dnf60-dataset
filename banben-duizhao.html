@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF60与70版本资料对照索引：数据集与站内资料分区</title>
+<meta name="description" content="DNF60版本与70级封顶版本的资料对照索引：哪些字段两版结构相同、哪些需要按版本分别查阅，并给出两版对应的站内资料页，避免把 70 版本数值误读到 60 版本。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/banben-duizhao.html">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.crumb{font-size:14px;color:var(--dim);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="./">DNF60/70版本资料数据集</a> · 60与70版本对照</p>
+<h1>DNF60与70版本资料对照索引</h1>
+<p class="lead">本仓库的四张表（职业、部位、品级、材料）字段结构在 60 与 70 版本通用，但等级区间、副本区域与装备档位不同版本必须分开取数。这一页说明哪些能直接复用、哪些要按版本查，并给出两版各自的站内资料页。</p>
+<p>数据文件：<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv">https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv</a>（也可整包下载 Releases）</p>
+<div class="card">
+<table>
+<thead><tr><th>数据项</th><th>60 版本</th><th>70 版本</th></tr></thead>
+<tbody>
+<tr><td>职业系与转职名</td><td>五系 20 转职（本仓库 jobs.csv）</td><td>同名体系，新增分支以站内 70 版本页为准</td></tr>
+<tr><td>装备部位与品级</td><td>9 部位、5 品级（本仓库两张表）</td><td>部位结构沿用，档位与套装不同</td></tr>
+<tr><td>等级区间</td><td>1–60（区域表已给推荐段）</td><td>封顶 70，等级段整体上移</td></tr>
+<tr><td>副本区域</td><td>洛兰→亡者峡谷共 8 段</td><td>区域表有增补，按 70 版本页取</td></tr>
+<tr><td>材料与小晶块</td><td>本仓库 materials.csv</td><td>用途沿用，高等级材料另计</td></tr>
+</tbody>
+</table>
+</div>
+<p class="lead">原则：字段名可复用，具体数值按版本取。不要把 70 版本的等级段或装备档位套到 60 版本页面上。</p>
+<h2>相关站内资料</h2>
+<div class="card"><ul>
+<li><a href="https://dnf2028.cn/zhanshi/dnf607086-banben-qubie.html">60、70、86 三个版本的区别（dnf2028.cn）</a> — <span class="lead">按系统逐个对比三个版本的核心差异</span></li>
+<li><a href="https://dnfdnf.cn/news/dnf6070-banben-zhuanti.html">dnf6070 版本专题（dnfdnf.cn）</a> — <span class="lead">60 与 70 两版攻略的汇总入口</span></li>
+<li><a href="https://dnf2026.cn/news/dnf26-60-to-70-sky.html">从 60 到 70 的变化（dnf2026.cn）</a> — <span class="lead">版本升级后玩法与地图的改动</span></li>
+<li><a href="https://dnf2026.cn/news/dnf26-level-cap-70.html">70 级封顶的版本记忆（dnf2026.cn）</a> — <span class="lead">70 版本玩家的实际体验记录</span></li>
+</ul></div>
+<h2>其他数据集</h2>
+<div class="pages"><div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>职业与转职</span></div><div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>装备部位与品级</span></div><div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>副本区域与材料</span></div><div class="pg"><b><a href="./">全部数据集总览</a></b><span>首页：五张表与下载</span></div></div>
+<footer>
+<p>数据仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0 · 数据来源 dnf2028.cn</p>
+</footer>
+</div>
+</body>
+</html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DNF60与70版本资料对照索引","description":"DNF60版本与70级封顶版本的资料对照索引：哪些字段两版结构相同、哪些需要按版本分别查阅，并给出两版对应的站内资料页，避免把 70 版本数值误读到 60 版本。","url":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/banben-duizhao.html","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"dnf2028.cn","url":"https://dnf2028.cn/"},"isAccessibleForFree":true,"keywords":["DNF60版本","DNF70版本","版本对照","怀旧服","游戏数据集"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/item-grades.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DNF60/70版本资料数据集","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/"},{"@type":"ListItem","position":2,"name":"60与70版本对照","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/banben-duizhao.html"}]}
+</script>
