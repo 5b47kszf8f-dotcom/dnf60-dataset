@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF70版本职业与装备数据集：19个转职、9部位、5品级（CSV）</title>
+<meta name="description" content="DNF70版本的职业与装备结构化数据：五大职业系19个转职（含觉醒名与甲种）、9个装备部位投入优先级、5个品级的获取来源，CSV CC BY 4.0，取自 dnf2028.cn 70版本资料页。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-zhiye-zhuangbei.html">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.crumb{font-size:14px;color:var(--dim);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="./">DNF60/70版本资料数据集</a> · 70 版本职业与装备</p>
+<h1>DNF70版本职业与装备数据集</h1>
+<p class="lead">两张装备表 + 一张职业表。职业表按 70 版本口径收录五大职业系 19 个转职，含觉醒名与甲种；装备表给部位投入优先级与品级分工。70 版本的装备逻辑不是「多了一档」，而是把「能穿」和「值得穿」分开了：紫装是入场券，粉装是常态，史诗是目标。</p>
+<p>数据文件：<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs70.csv">jobs70.csv</a>、<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip70-slots.csv">equip70-slots.csv</a>、<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip70-grades.csv">equip70-grades.csv</a>（也可整包下载 Releases）</p>
+<h2>职业与转职（jobs70.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>family</th>
+<th>job</th>
+<th>awakening</th>
+<th>armor</th>
+<th>role</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>鬼剑士（男）</td><td>剑魂</td><td>剑圣</td><td>轻甲</td><td>近战物理</td><td>精通各类武器，连招流畅，适合喜欢武器切换</td></tr>
+<tr><td>鬼剑士（男）</td><td>狂战士</td><td>狱血魔神</td><td>重甲</td><td>近战物理</td><td>血气系，前期偏弱，开放血之狂暴后越来越强</td></tr>
+<tr><td>鬼剑士（男）</td><td>鬼泣</td><td>弑魂</td><td>布甲</td><td>近战魔法</td><td>召唤鬼神，偏后期成型，控场与爆发兼具</td></tr>
+<tr><td>鬼剑士（男）</td><td>阿修罗</td><td>大暗黑天</td><td>板甲</td><td>中远程魔法</td><td>波动技能输出，刷图稳定，不想贴脸的选这个</td></tr>
+<tr><td>格斗家（女）</td><td>气功师</td><td>百花缭乱</td><td>布甲</td><td>近战魔法/辅助</td><td>念气系，可辅助可输出，新手友好</td></tr>
+<tr><td>格斗家（女）</td><td>散打</td><td>武神</td><td>轻甲</td><td>近战物理</td><td>体术爆发极高，吃操作与装备</td></tr>
+<tr><td>格斗家（女）</td><td>街霸</td><td>毒王</td><td>重甲</td><td>近战物理控制</td><td>异常状态与投掷，控制能力强</td></tr>
+<tr><td>格斗家（女）</td><td>柔道家</td><td>暴风眼</td><td>轻甲</td><td>近战物理控制</td><td>以抓取技能为主，天然控场位</td></tr>
+<tr><td>神枪手（男）</td><td>漫游枪手</td><td>枪神</td><td>皮甲</td><td>远程物理</td><td>花式射击，前期防御低，适合愿意练走位</td></tr>
+<tr><td>神枪手（男）</td><td>枪炮师</td><td>狂暴者</td><td>重甲</td><td>远程重火力</td><td>重火器远程轰炸，操作简单、射程远</td></tr>
+<tr><td>神枪手（男）</td><td>机械师</td><td>机械战神</td><td>布甲</td><td>远程召唤/魔法</td><td>召唤机器人作战，血少防低</td></tr>
+<tr><td>神枪手（男）</td><td>弹药专家</td><td>大将军</td><td>皮甲</td><td>远程物理/魔法</td><td>属性子弹与手雷，刷图节奏舒服</td></tr>
+<tr><td>魔法师（女）</td><td>元素师</td><td>大魔导师</td><td>布甲</td><td>远程魔法</td><td>伤害顶尖但身板脆</td></tr>
+<tr><td>魔法师（女）</td><td>召唤师</td><td>月之女皇</td><td>布甲</td><td>远程召唤</td><td>召唤兽作战，操作省心</td></tr>
+<tr><td>魔法师（女）</td><td>战斗法师</td><td>贝亚娜斗神</td><td>皮甲</td><td>近战魔法</td><td>少见的近战法师，操作上限很高</td></tr>
+<tr><td>魔法师（女）</td><td>魔道学者</td><td>魔术师</td><td>皮甲</td><td>远程魔法</td><td>魔道机械，技能有趣、风格灵活</td></tr>
+<tr><td>圣职者（男）</td><td>圣骑士</td><td>天启者</td><td>板甲</td><td>辅助/物理</td><td>团队核心辅助，加血加状态，上手简单</td></tr>
+<tr><td>圣职者（男）</td><td>蓝拳圣使</td><td>神之手</td><td>重甲</td><td>近战物理</td><td>快速连击见长，操作华丽但难度高</td></tr>
+<tr><td>圣职者（男）</td><td>驱魔师</td><td>龙斗士</td><td>重甲或板甲</td><td>物理/魔法双线</td><td>式神与巨兵，玩法均衡</td></tr>
+</tbody></table></div>
+<h2>部位与投入优先级（equip70-slots.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>slot</th>
+<th>priority</th>
+<th>contribution</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>武器</td><td>1</td><td>基础攻击+强化收益</td><td>预算第一顺位；先做到 +7 或 +10 稳住再转其他部位</td></tr>
+<tr><td>上衣</td><td>2</td><td>力量/智力等主属性</td><td>主属性来源，附魔收益直接</td></tr>
+<tr><td>下装</td><td>3</td><td>力量/智力等主属性</td><td>与上衣同属主属性来源</td></tr>
+<tr><td>手镯</td><td>4</td><td>属性强化与攻击速度等小词条</td><td>首饰三件之一，遇到关键小词条不要放过</td></tr>
+<tr><td>项链</td><td>4</td><td>属性强化与攻击速度等小词条</td><td>首饰三件之一，带关键小词条的优先</td></tr>
+<tr><td>戒指</td><td>4</td><td>属性强化与攻击速度等小词条</td><td>首饰三件之一，先看词条再看品级</td></tr>
+<tr><td>头肩</td><td>5</td><td>防御与抗魔值</td><td>防具三件是抗魔值的主要来源之一</td></tr>
+<tr><td>腰带</td><td>6</td><td>防御与抗魔值</td><td>同上</td></tr>
+<tr><td>鞋</td><td>7</td><td>防御与抗魔值（部分影响移速）</td><td>同上</td></tr>
+</tbody></table></div>
+<h2>品级分工（equip70-grades.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>grade</th>
+<th>color</th>
+<th>role_in_70</th>
+<th>source</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>普通</td><td>白色</td><td>几乎不用于实战</td><td>商店/低级图</td><td>过渡用，不建议投入强化</td></tr>
+<tr><td>高级</td><td>蓝色</td><td>入场装</td><td>副本掉落/制作</td><td>快速替换，不必停留</td></tr>
+<tr><td>稀有</td><td>紫色</td><td>能下副本的最低门槛</td><td>普通图掉落/任务/市场</td><td>机能撑到 65 级左右，不要堆强化与附魔</td></tr>
+<tr><td>神器</td><td>粉色</td><td>绝大多数玩家的主力档位</td><td>掉落/制作/任务三条线</td><td>分「可交易」与「制作限定」两类；制作限定往往比同级掉落更稳</td></tr>
+<tr><td>史诗</td><td>橙色</td><td>目标位，按单件规划</td><td>深渊派对一类特殊掉落</td><td>掉率低、随机性大；按单件算，不按套装算</td></tr>
+</tbody></table></div>
+<h2>相关站内资料</h2>
+<div class="card"><ul>
+<li><a href="https://dnf2028.cn/news/dnf70-job-class-guide.html">DNF70版本职业选择前瞻（dnf2028.cn）</a> — <span class="lead">19 个转职的定位、觉醒方向与新手推荐</span></li>
+<li><a href="https://dnf2028.cn/news/dnf70-equip-index.html">DNF70版本装备图鉴（dnf2028.cn）</a> — <span class="lead">部位、品级与粉装史诗的获取顺序</span></li>
+<li><a href="https://dnf2028.cn/news/dnf70-enhance-enchant.html">DNF70版本强化与附魔体系（dnf2028.cn）</a> — <span class="lead">投入顺序、成本与优先级</span></li>
+<li><a href="./dnf60-zhiye.html">60 版本职业与转职数据集（本仓库）</a> — <span class="lead">同口径的 60 版本对照，便于两版比对</span></li>
+</ul></div>
+<h2>数据集其他分册</h2>
+<div class="pages"><div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>dnf60-zhiye.html</span></div><div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>dnf60-zhuangbei.html</span></div><div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>dnf60-fuben.html</span></div><div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>banben-duizhao.html</span></div><div class="pg"><b><a href="./dnf70-shengji-fuben.html">DNF70版本练级与异界数据集</a></b><span>dnf70-shengji-fuben.html</span></div><div class="pg"><b><a href="./">全部数据集总览</a></b><span>首页：七张表与下载</span></div></div>
+<footer>
+<p>数据仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0 · 70 版本字段来源：dnf2028.cn 站内 70 版本页</p>
+</footer>
+</div>
+</body>
+</html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DNF70版本职业与装备数据集","description":"DNF70版本的职业与装备结构化数据：五大职业系19个转职（含觉醒名与甲种）、9个装备部位投入优先级、5个品级的获取来源，CSV CC BY 4.0，取自 dnf2028.cn 70版本资料页。","url":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-zhiye-zhuangbei.html","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"dnf2028.cn","url":"https://dnf2028.cn/"},"isAccessibleForFree":true,"keywords":["DNF70版本职业","转职觉醒","70版本装备","粉装","史诗","游戏数据集"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs70.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip70-slots.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/equip70-grades.csv"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DNF60/70版本资料数据集","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/"},{"@type":"ListItem","position":2,"name":"70 版本职业与装备","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-zhiye-zhuangbei.html"}]}
+</script>
