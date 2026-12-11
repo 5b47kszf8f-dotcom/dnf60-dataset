@@ -39,6 +39,19 @@
 | `data/dungeon-regions.csv` | 副本区域与推荐等级段 | 8 区域 |
 | `data/materials.csv` | 常见材料与用途 | 8 条常用材料 |
 
+## 在线页面（Pages 分册）
+
+数据集按主题拆成四页，每页是一张完整数据表，并附该主题的详细资料入口：
+
+| 分册页 | 内容 | 地址 |
+|---|---|---|
+| 职业与转职 | 五系 20 转职的定位、加入版本与特点 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhiye.html> |
+| 装备部位与品级 | 9 部位、5 品级的获取方式与可交易性 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-zhuangbei.html> |
+| 副本区域与材料 | 8 段区域与推荐等级、8 种材料用途 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-fuben.html> |
+| 60 与 70 版本对照 | 哪些字段两版通用、哪些必须分版本取数 | <https://5b47kszf8f-dotcom.github.io/dnf60-dataset/banben-duizhao.html> |
+
+统一导航页（三站与分册页的总入口）：<https://5b47kszf8f-dotcom.github.io/>
+
 ## 字段说明
 
 **jobs.csv**
@@ -93,7 +106,7 @@ family,job,role,release,note
 |---|---|---|
 | DOI | `10.57760/sciencedb.01e9d`（审核中，doi.org 暂未解析） | 数据仓储注册号，审核通过后转为正式解析 |
 | CSTR | [`31253.11.sciencedb.01e9d`](https://cstr.cn/31253.11.sciencedb.01e9d) | 中国科技资源标识，用于国内科技资源体系 |
-| 数据包 | [`dnf60-dataset-v1.1.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.1-2026-12/dnf60-dataset-v1.1.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
+| 数据包 | [`dnf60-dataset-v1.0.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.0-2026-11/dnf60-dataset-v1.0.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
 
 > 审核状态：ScienceDB 策展人形式审核为 1–2 个工作日，审核通过后 DOI 由「未注册」转为正式解析。若引用时 DOI 尚未生效，可直接使用上面的 GitHub Release 直链。
 
@@ -114,7 +127,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 
 ## 使用与引用
 
-- 打包下载：Releases 中的 `dnf60-dataset-v1.1.zip`（含 5 个 CSV、README、datapackage.json、index.html 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
+- 打包下载：Releases 中的 `dnf60-dataset-v1.0.zip`（含 5 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
 - 许可：CC BY 4.0，可自由使用与再分发，需注明来源。
 - 引用：优先引用上述 DOI / CSTR；未正式引用时，至少注明 `数据来源：dnf2028.cn（DNF60版本资料百科）`。
 - 等级区间与掉落口径以 60 级封顶版本为准，不含后期版本改版内容。
@@ -123,8 +136,8 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 
 - 2026-11-30：首次发布，收录 5 个基础表（职业 / 装备部位 / 品级 / 副本区域 / 材料）。
 - 2026-12-10：补充 DOI / CSTR 引用标识与双语引用格式。
-- 2026-12-11：开启 GitHub Pages 在线阅读页，新增 frictionless datapackage.json，README 的 DOI 改为「审核中（doi.org 未解析）」如实标注；发布 v1.1 数据包。
 - 2026-12-10：修正「数据集一览」行数口径（jobs 20 条、材料 8 条），把数据示例改为 csv 真实内容，新增 CITATION.cff 与三站数据开放页入口。
+- 2026-12-11：Pages 拆为四张分册页（职业 / 装备 / 副本 / 版本对照），新增 sitemap.xml 与 robots.txt，并建立统一导航页 <https://5b47kszf8f-dotcom.github.io/>。
 
 ## 说明
 
