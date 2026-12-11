@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DNF60/70版本资料数据集 · 职业装备副本材料（CSV）</title>
-<meta name="description" content="DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、材料，共五张 CSV 表，CC BY 4.0 可自由引用。按主题分为职业、装备、副本、版本对照四个分册页。由 dnf2028.cn 整理校对。">
+<title>DNF60/70版本资料数据集 · 职业装备副本练级异界（CSV）</title>
+<meta name="description" content="DNF60与70版本公开结构化数据集：60 版的职业转职、装备部位、品级、副本区域、材料五张表，加 70 版的职业觉醒、部位投入、品级分工、练级分段、地图层级、异界门槛与三副本五张表，共十张 CSV，CC BY 4.0 可自由引用。按主题分为六个分册页。由 dnf2028.cn 整理校对。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/">
 <style>
@@ -43,11 +43,13 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
 <p class="lead">以国服「60 级封顶」（2008–2009）与「70 级封顶」两个怀旧版本为基准，整理的公开结构化数据。字段可枚举、可核对，全部为 CSV，遵循 CC BY 4.0。</p>
 
 <h2>按主题查看数据集</h2>
-<p>五张表按主题拆成四页，每页给出一张或两张完整数据表，并附该主题对应的站内资料：</p>
+<p>十张表按主题拆成六页，每页给出完整数据表，并附该主题对应的站内资料：</p>
 <div class="pages">
   <div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>五大职业系、20 个转职分支的定位与特点（jobs.csv）</span></div>
   <div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>9 个装备部位、5 个品级的获取方式与可交易性（equip-slots.csv、item-grades.csv）</span></div>
   <div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>8 段副本区域与推荐等级、8 种常见材料用途（dungeon-regions.csv、materials.csv）</span></div>
+  <div class="pg"><b><a href="./dnf70-zhiye-zhuangbei.html">DNF70版本职业与装备数据集</a></b><span>19 个转职（含觉醒名与甲种）、9 部位投入优先级、5 品级分工（jobs70.csv 等 3 张表）</span></div>
+  <div class="pg"><b><a href="./dnf70-shengji-fuben.html">DNF70版本练级与异界数据集</a></b><span>60–70 四段路线、地图三层、异界三项门槛与三副本（leveling70.csv 等 4 张表）</span></div>
   <div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>哪些字段两版通用、哪些必须按版本取数</span></div>
 </div>
 
@@ -61,6 +63,13 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
 <tr><td><code>data/item-grades.csv</code></td><td>装备品级（颜色）与获取方式</td><td>5</td><td><a href="./dnf60-zhuangbei.html">装备</a></td></tr>
 <tr><td><code>data/dungeon-regions.csv</code></td><td>副本区域与推荐等级段</td><td>8</td><td><a href="./dnf60-fuben.html">副本</a></td></tr>
 <tr><td><code>data/materials.csv</code></td><td>常见材料与用途</td><td>8</td><td><a href="./dnf60-fuben.html">副本</a></td></tr>
+<tr><td><code>data/jobs70.csv</code></td><td>70 版本五大职业系 19 个转职、觉醒名与甲种</td><td>19</td><td><a href="./dnf70-zhiye-zhuangbei.html">70 职业装备</a></td></tr>
+<tr><td><code>data/equip70-slots.csv</code></td><td>70 版本 9 个部位的投入优先级与词条贡献</td><td>9</td><td><a href="./dnf70-zhiye-zhuangbei.html">70 职业装备</a></td></tr>
+<tr><td><code>data/equip70-grades.csv</code></td><td>70 版本 5 个品级的分工、来源与停手线</td><td>5</td><td><a href="./dnf70-zhiye-zhuangbei.html">70 职业装备</a></td></tr>
+<tr><td><code>data/leveling70.csv</code></td><td>60–70 四段路线：重点、装备动作与提示</td><td>4</td><td><a href="./dnf70-shengji-fuben.html">70 练级异界</a></td></tr>
+<tr><td><code>data/maps70-layers.csv</code></td><td>地图三层：旧大陆 / 天界 / 异界的区间与定位</td><td>3</td><td><a href="./dnf70-shengji-fuben.html">70 练级异界</a></td></tr>
+<tr><td><code>data/otherworld-threshold70.csv</code></td><td>异界三项门槛：等级、抗魔值、门票与次数</td><td>3</td><td><a href="./dnf70-shengji-fuben.html">70 练级异界</a></td></tr>
+<tr><td><code>data/dungeon70.csv</code></td><td>异界三个副本的难度次序与站位分工</td><td>3</td><td><a href="./dnf70-shengji-fuben.html">70 练级异界</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -97,7 +106,7 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "DNF60/70版本资料数据集",
-  "description": "DNF60与70版本公开结构化数据集：职业转职、装备部位、品级、副本区域、常见材料，CSV 格式。",
+  "description": "DNF60与70版本公开结构化数据集：60 版职业转职、装备部位、品级、副本区域、常见材料，70 版职业觉醒、部位投入、品级分工、练级分段、地图层级、异界门槛与三副本，CSV 格式。",
   "url": "https://5b47kszf8f-dotcom.github.io/dnf60-dataset/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {"@type": "Organization", "name": "dnf2028.cn", "url": "https://dnf2028.cn/"},
@@ -105,7 +114,10 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
   "keywords": ["DNF", "DNF60版本", "DNF70版本", "怀旧服", "游戏数据集"],
   "distribution": [
     {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"}
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs70.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/leveling70.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon70.csv"}
   ]
 }
 </script>
