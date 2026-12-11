@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF60版本副本区域与材料数据集：8个区域8种材料（CSV）</title>
+<meta name="description" content="DNF60版本副本区域（洛兰、格兰之森、天空之城、天帷巨兽、暗黑城、诺斯玛尔、万年雪山、亡者峡谷）与推荐等级段，以及常见材料用途的结构化数据表，CSV CC BY 4.0。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-fuben.html">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.crumb{font-size:14px;color:var(--dim);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="./">DNF60/70版本资料数据集</a> · 副本区域与材料</p>
+<h1>DNF60版本副本区域与材料数据集</h1>
+<p class="lead">区域表按 60 级封顶版本排列，字段为区域名、推荐等级段与该区域代表副本；材料表收录小晶块、结晶体与元素结晶的用途与来源。等级段为版本内常见推荐值，不同服务器可能有微小调整。</p>
+<p>数据文件：<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv">https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv</a>（也可整包下载 Releases）</p>
+<h2>副本区域（dungeon-regions.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>﻿region</th>
+<th>level_range</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>洛兰</td><td>1-9</td><td>新手起步区域</td></tr>
+<tr><td>格兰之森</td><td>10-17</td><td>含雷鸣废墟等经典图</td></tr>
+<tr><td>天空之城</td><td>18-24</td><td>悬空城等，紫装产出区</td></tr>
+<tr><td>天帷巨兽</td><td>25-32</td><td>深海与城主宫殿</td></tr>
+<tr><td>暗黑城</td><td>33-40</td><td>无头骑士等高难图</td></tr>
+<tr><td>诺斯玛尔</td><td>41-48</td><td>悲鸣洞穴等</td></tr>
+<tr><td>万年雪山</td><td>49-55</td><td>高等级挑战区</td></tr>
+<tr><td>亡者峡谷</td><td>56-60</td><td>版本末期高难副本</td></tr>
+</tbody></table></div>
+<h2>常见材料（materials.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>﻿name</th>
+<th>usage</th>
+<th>source</th>
+</tr></thead><tbody>
+<tr><td>无色小晶块</td><td>技能消耗与强化消耗</td><td>副本掉落/分解装备</td></tr>
+<tr><td>红色小晶块</td><td>部分技能与制作消耗</td><td>副本掉落</td></tr>
+<tr><td>蓝色小晶块</td><td>部分技能与制作消耗</td><td>副本掉落</td></tr>
+<tr><td>黑色小晶块</td><td>部分技能与制作消耗</td><td>副本掉落</td></tr>
+<tr><td>白色小晶块</td><td>部分技能与制作消耗</td><td>副本掉落</td></tr>
+<tr><td>矛盾结晶体</td><td>高等级强化消耗</td><td>副本掉落/商店</td></tr>
+<tr><td>下级元素结晶</td><td>装备制作与附魔相关</td><td>分解与商店</td></tr>
+<tr><td>上级元素结晶</td><td>高等级装备制作</td><td>分解与商店</td></tr>
+</tbody></table></div>
+<h2>相关站内资料</h2>
+<div class="card"><ul>
+<li><a href="https://dnf2028.cn/news/ancient-dungeon-60.html">60版本古代副本（dnf2028.cn）</a> — <span class="lead">与本表区域对应的副本打法与要点</span></li>
+<li><a href="https://dnf2028.cn/news/dungeon-difficulty-60.html">副本难度分档（dnf2028.cn）</a> — <span class="lead">普通到地狱的难度档位差异</span></li>
+<li><a href="https://dnfdnf.cn/news/60-banben-gonglue.html">60版本开荒攻略（dnfdnf.cn）</a> — <span class="lead">从洛兰到亡者峡谷的开荒顺序</span></li>
+</ul></div>
+<h2>其他数据集</h2>
+<div class="pages"><div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>职业与转职</span></div><div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>装备部位与品级</span></div><div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>60与70版本对照</span></div><div class="pg"><b><a href="./">全部数据集总览</a></b><span>首页：五张表与下载</span></div></div>
+<footer>
+<p>数据仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0 · 数据来源 dnf2028.cn</p>
+</footer>
+</div>
+</body>
+</html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DNF60版本副本区域与材料数据集","description":"DNF60版本副本区域（洛兰、格兰之森、天空之城、天帷巨兽、暗黑城、诺斯玛尔、万年雪山、亡者峡谷）与推荐等级段，以及常见材料用途的结构化数据表，CSV CC BY 4.0。","url":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-fuben.html","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"dnf2028.cn","url":"https://dnf2028.cn/"},"isAccessibleForFree":true,"keywords":["DNF60版本副本","副本区域","格兰之森","暗黑城","亡者峡谷","游戏数据集"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/materials.csv"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DNF60/70版本资料数据集","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/"},{"@type":"ListItem","position":2,"name":"副本区域与材料","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf60-fuben.html"}]}
+</script>
