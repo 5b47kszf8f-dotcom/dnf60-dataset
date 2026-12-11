@@ -93,7 +93,7 @@ family,job,role,release,note
 |---|---|---|
 | DOI | `10.57760/sciencedb.01e9d`（审核中，doi.org 暂未解析） | 数据仓储注册号，审核通过后转为正式解析 |
 | CSTR | [`31253.11.sciencedb.01e9d`](https://cstr.cn/31253.11.sciencedb.01e9d) | 中国科技资源标识，用于国内科技资源体系 |
-| 数据包 | [`dnf60-dataset-v1.0.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.0-2026-11/dnf60-dataset-v1.0.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
+| 数据包 | [`dnf60-dataset-v1.1.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.1-2026-12/dnf60-dataset-v1.1.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
 
 > 审核状态：ScienceDB 策展人形式审核为 1–2 个工作日，审核通过后 DOI 由「未注册」转为正式解析。若引用时 DOI 尚未生效，可直接使用上面的 GitHub Release 直链。
 
@@ -114,7 +114,7 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 
 ## 使用与引用
 
-- 打包下载：Releases 中的 `dnf60-dataset-v1.0.zip`（含 5 个 CSV、README 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
+- 打包下载：Releases 中的 `dnf60-dataset-v1.1.zip`（含 5 个 CSV、README、datapackage.json、index.html 与 LICENSE，附 `SHA256SUMS.txt` 校验）。
 - 许可：CC BY 4.0，可自由使用与再分发，需注明来源。
 - 引用：优先引用上述 DOI / CSTR；未正式引用时，至少注明 `数据来源：dnf2028.cn（DNF60版本资料百科）`。
 - 等级区间与掉落口径以 60 级封顶版本为准，不含后期版本改版内容。
