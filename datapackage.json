@@ -7,17 +7,17 @@
   "version": "1.2",
   "contributors": [{"title": "dnf2028.cn", "path": "https://dnf2028.cn/"}],
   "resources": [
-    {"name": "jobs", "path": "data/jobs.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "equip-slots", "path": "data/equip-slots.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "item-grades", "path": "data/item-grades.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "dungeon-regions", "path": "data/dungeon-regions.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "materials", "path": "data/materials.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "jobs70", "path": "data/jobs70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "equip70-slots", "path": "data/equip70-slots.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "equip70-grades", "path": "data/equip70-grades.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "leveling70", "path": "data/leveling70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "maps70-layers", "path": "data/maps70-layers.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "otherworld-threshold70", "path": "data/otherworld-threshold70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
-    {"name": "dungeon70", "path": "data/dungeon70.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"}
+    {"name": "jobs", "path": "data/dnf60-jobs-zhuanzhi.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip-slots", "path": "data/dnf60-equip-buwei.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "item-grades", "path": "data/dnf60-item-pinji.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "dungeon-regions", "path": "data/dnf60-dungeon-quyu.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "materials", "path": "data/dnf60-materials-cailiao.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "jobs70", "path": "data/dnf70-jobs-juexing.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip70-slots", "path": "data/dnf70-equip-buwei.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "equip70-grades", "path": "data/dnf70-equip-pinji.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "leveling70", "path": "data/dnf70-leveling-luxian.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "maps70-layers", "path": "data/dnf70-maps-sanceng.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "otherworld-threshold70", "path": "data/dnf70-otherworld-menkan.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"},
+    {"name": "dungeon70", "path": "data/dnf70-dungeon-yijie.csv", "profile": "tabular-data-resource", "encoding": "utf-8", "format": "csv"}
   ]
 }

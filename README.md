@@ -33,18 +33,18 @@
 
 | 文件 | 内容 | 行数口径 |
 |---|---|---|
-| `data/jobs.csv` | 五大职业系与各自转职分支 | 20 条（5 系 × 4 转职） |
-| `data/equip-slots.csv` | 装备部位与可穿戴件数 | 9 部位 |
-| `data/item-grades.csv` | 装备品级（颜色）与获取方式 | 5 档 |
-| `data/dungeon-regions.csv` | 副本区域与推荐等级段 | 8 区域 |
-| `data/materials.csv` | 常见材料与用途 | 8 条常用材料 |
-| `data/jobs70.csv` | 70 版五系 19 转职、觉醒名与甲种 | 19 条 |
-| `data/equip70-slots.csv` | 70 版 9 部位的投入优先级与词条贡献 | 9 部位 |
-| `data/equip70-grades.csv` | 70 版 5 品级的分工、来源与停手线 | 5 档 |
-| `data/leveling70.csv` | 60–70 四段路线（重点 / 装备动作 / 提示） | 4 段 |
-| `data/maps70-layers.csv` | 地图三层：旧大陆 / 天界 / 异界 | 3 层 |
-| `data/otherworld-threshold70.csv` | 异界三项门槛：等级 / 抗魔值 / 门票次数 | 3 条 |
-| `data/dungeon70.csv` | 异界三副本难度次序与站位分工 | 3 副本 |
+| `data/dnf60-jobs-zhuanzhi.csv` | 五大职业系与各自转职分支 | 20 条（5 系 × 4 转职） |
+| `data/dnf60-equip-buwei.csv` | 装备部位与可穿戴件数 | 9 部位 |
+| `data/dnf60-item-pinji.csv` | 装备品级（颜色）与获取方式 | 5 档 |
+| `data/dnf60-dungeon-quyu.csv` | 副本区域与推荐等级段 | 8 区域 |
+| `data/dnf60-materials-cailiao.csv` | 常见材料与用途 | 8 条常用材料 |
+| `data/dnf70-jobs-juexing.csv` | 70 版五系 19 转职、觉醒名与甲种 | 19 条 |
+| `data/dnf70-equip-buwei.csv` | 70 版 9 部位的投入优先级与词条贡献 | 9 部位 |
+| `data/dnf70-equip-pinji.csv` | 70 版 5 品级的分工、来源与停手线 | 5 档 |
+| `data/dnf70-leveling-luxian.csv` | 60–70 四段路线（重点 / 装备动作 / 提示） | 4 段 |
+| `data/dnf70-maps-sanceng.csv` | 地图三层：旧大陆 / 天界 / 异界 | 3 层 |
+| `data/dnf70-otherworld-menkan.csv` | 异界三项门槛：等级 / 抗魔值 / 门票次数 | 3 条 |
+| `data/dnf70-dungeon-yijie.csv` | 异界三副本难度次序与站位分工 | 3 副本 |
 
 ## 在线页面（Pages 分册）
 
@@ -117,7 +117,7 @@
 
 ## 数据示例
 
-`data/jobs.csv`
+`data/dnf60-jobs-zhuanzhi.csv`
 
 ```
 family,job,role,release,note
@@ -129,7 +129,7 @@ family,job,role,release,note
 圣职者,圣骑士,辅助/物理,首发版本,光环与复活，团队核心
 ```
 
-完整字段以仓库内 `data/jobs.csv` 为准（5 列：`family,job,role,release,note`）。
+完整字段以仓库内 `data/dnf60-jobs-zhuanzhi.csv` 为准（5 列：`family,job,role,release,note`）。
 
 ## 引用标识（DOI / CSTR）
 
