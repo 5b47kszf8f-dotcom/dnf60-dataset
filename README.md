@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Release](https://img.shields.io/github/v/release/5b47kszf8f-dotcom/dnf60-dataset?label=release)](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases)
-[![DOI](https://img.shields.io/badge/DOI-10.57760%2Fsciencedb.01e9d-blue)](https://doi.org/10.57760/sciencedb.01e9d)
+[![Pages](https://img.shields.io/badge/pages-online-brightgreen)](https://5b47kszf8f-dotcom.github.io/dnf60-dataset/)
 [![Source](https://img.shields.io/badge/source-dnf2028.cn-blue)](https://dnf2028.cn/)
 
 以国服 2008–2009 年「60 级封顶」版本为基准整理的公开结构化数据，用于查询、二次整理与引用。
@@ -91,7 +91,7 @@ family,job,role,release,note
 
 | 标识 | 值 | 说明 |
 |---|---|---|
-| DOI | [`10.57760/sciencedb.01e9d`](https://doi.org/10.57760/sciencedb.01e9d) | 数据仓储注册号，优先级最高的引用标识 |
+| DOI | `10.57760/sciencedb.01e9d`（审核中，doi.org 暂未解析） | 数据仓储注册号，审核通过后转为正式解析 |
 | CSTR | [`31253.11.sciencedb.01e9d`](https://cstr.cn/31253.11.sciencedb.01e9d) | 中国科技资源标识，用于国内科技资源体系 |
 | 数据包 | [`dnf60-dataset-v1.0.zip`](https://github.com/5b47kszf8f-dotcom/dnf60-dataset/releases/download/v1.0-2026-11/dnf60-dataset-v1.0.zip) | 5 个 CSV + README + LICENSE，配 `SHA256SUMS.txt` |
 
@@ -130,3 +130,4 @@ dnf2028.cn. DNF 60-Cap Static Dataset: Classes, Equipment Slots, Item Grades,
 本仓库只收录「可枚举、可核对」的静态事实（职业、部位、品级、区域、材料），不含实时掉率、市场价格等易变数值——这类数值在不同服务器差异很大，写进数据集反而失真。
 
 如发现错漏，欢迎提 Issue。
+
