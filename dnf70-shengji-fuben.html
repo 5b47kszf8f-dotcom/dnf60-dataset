@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DNF70版本练级与异界数据集：60-70分段、异界门槛与三个副本（CSV）</title>
+<meta name="description" content="DNF70版本 60-70 十级分段路线、地图三层结构（旧大陆/天界/异界）、异界三项门槛与哥布林王国、蠕动之城、兰蒂卢斯的鹰犬三个副本的机制要点，CSV CC BY 4.0。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-shengji-fuben.html">
+<style>
+:root{--bg:#0f1524;--card:#172038;--line:#24304d;--gold:#f2c14e;--txt:#e6ecf7;--dim:#8fa6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--gold)}
+p{margin:10px 0}
+.lead{color:var(--dim)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.crumb{font-size:14px;color:var(--dim);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--gold);font-weight:600;white-space:nowrap}
+code{background:#0b1220;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:14px}
+ul{padding-left:20px}
+.pages{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.pages{grid-template-columns:1fr 1fr}}
+.pg{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.pg b{display:block;color:#fff;margin-bottom:4px}
+.pg span{color:var(--dim);font-size:14px}
+footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="./">DNF60/70版本资料数据集</a> · 70 版本练级与异界</p>
+<h1>DNF70版本练级与异界数据集</h1>
+<p class="lead">60 到 70 不是「再练十级」，是换了一套地图节奏：旧大陆是一条线，70 版本变成两层楼（地面旧大陆 + 天上天界），异界则是独立入口的高难内容。本页把分段路线、地图层级、异界门槛与三个副本的机制要点做成可核对表格。</p>
+<p>数据文件：<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/leveling70.csv">leveling70.csv</a>、<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/maps70-layers.csv">maps70-layers.csv</a>、<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/otherworld-threshold70.csv">otherworld-threshold70.csv</a>、<a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon70.csv">dungeon70.csv</a>（也可整包下载 Releases）</p>
+<h2>60-70 分段路线（leveling70.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>stage</th>
+<th>level_range</th>
+<th>focus</th>
+<th>gear_action</th>
+<th>tip</th>
+</tr></thead><tbody>
+<tr><td>一</td><td>60-62</td><td>打通天界入口与主线</td><td>装备不用换，60 级紫装粉装够用</td><td>主线优先于刷图：主线给经验、装备与地图权限</td></tr>
+<tr><td>二</td><td>63-65</td><td>换装窗口，同时保持经验效率</td><td>先换武器，防具逐件替换</td><td>选经验/疲劳比高的图，而不是掉落好的图</td></tr>
+<tr><td>三</td><td>66-68</td><td>最易掉队的一段</td><td>至少保证武器与上衣、下装为 65 级以上粉装</td><td>固定刷 2-3 张高经验图，不要每天换图</td></tr>
+<tr><td>四</td><td>69-70</td><td>单级经验需求最高</td><td>这一段不建议同时追装备</td><td>任务+副本+活动三线叠加；先清经验任务再刷图补差</td></tr>
+</tbody></table></div>
+<h2>地图三层（maps70-layers.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>layer</th>
+<th>level_range</th>
+<th>town_or_entry</th>
+<th>content</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>旧大陆</td><td>1-60 为主（洛兰→诺斯玛尔）</td><td>赫顿玛尔等旧城镇</td><td>60 版本的地图层，练级前期主场</td><td>70 版本仍存在但不再是主力练级区</td></tr>
+<tr><td>天界</td><td>60-70 主线主要推进段</td><td>根特</td><td>70 版本新增的一层：自己的城镇、主线与副本群</td><td>60 级之后经验效率高的图集中在这一层</td></tr>
+<tr><td>异界</td><td>60+ 且需满足抗魔值</td><td>独立入口（不在天界城镇内）</td><td>高难内容，考抗魔与四人配合</td><td>不属于练级路线，收益是套装材料与部件</td></tr>
+</tbody></table></div>
+<h2>异界门槛（otherworld-threshold70.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>threshold</th>
+<th>requirement</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>等级</td><td>60 级以上</td><td>按公开资料的通行口径，具体以游戏内提示为准；等级不够连入口都点不开</td></tr>
+<tr><td>抗魔值</td><td>达到异界门槛</td><td>不足时进图会被按比例减伤——不是打不动，是打出来的数字被砍掉一截</td></tr>
+<tr><td>门票与次数</td><td>有进入次数限制</td><td>门票靠材料或市场获得；进图前先想清楚这次是练机制还是刷材料</td></tr>
+</tbody></table></div>
+<h2>三个异界副本（dungeon70.csv）</h2>
+<div class="card"><table><thead><tr>
+<th>dungeon</th>
+<th>difficulty_order</th>
+<th>mechanic</th>
+<th>team_focus</th>
+<th>note</th>
+</tr></thead><tbody>
+<tr><td>哥布林王国</td><td>1</td><td>敌多、房间节奏快，靠清得快避免被围</td><td>一人开路拉怪、一人群体输出、一人盯召唤与复活房间、一人收尾救人</td><td>最常见的翻车原因是所有人只打眼前那只，后排没人管</td></tr>
+<tr><td>蠕动之城</td><td>2</td><td>机制型副本，部分房间有明确该做与不该做</td><td>至少一人知道全流程，专人盯机制触发</td><td>三个异界图里看攻略收益最高的一张，别凭感觉打</td></tr>
+<tr><td>兰蒂卢斯的鹰犬</td><td>3</td><td>敌人强度高、机制组合多</td><td>输出位保持压力，辅助位在正确时机给控制或保护</td><td>综合难度最高，通常最后打；队伍有弱装成员先去前两张练配合</td></tr>
+</tbody></table></div>
+<h2>相关站内资料</h2>
+<div class="card"><ul>
+<li><a href="https://dnf2028.cn/news/dnf70-leveling-route.html">DNF70版本 60 到 70 练级路线（dnf2028.cn）</a> — <span class="lead">分段路线与三种疲劳分配模型</span></li>
+<li><a href="https://dnf2028.cn/news/dnf70-new-maps-towns.html">DNF70版本新增地图与城镇（dnf2028.cn）</a> — <span class="lead">天界、根特与异界入口的走法</span></li>
+<li><a href="https://dnf2028.cn/news/dnf70-otherworld-dungeon.html">DNF70版本异界地下城攻略（dnf2028.cn）</a> — <span class="lead">三个副本的门槛、机制与四人分工</span></li>
+<li><a href="https://dnfdnf.cn/news/70-banben-gonglue.html">70 版本练级攻略（dnfdnf.cn）</a> — <span class="lead">从 60 到 70 的实操顺序</span></li>
+<li><a href="https://dnf2026.cn/news/dnf26-level-cap-70.html">70 级封顶的版本记忆（dnf2026.cn）</a> — <span class="lead">70 版本玩家的实际体验记录</span></li>
+</ul></div>
+<h2>数据集其他分册</h2>
+<div class="pages"><div class="pg"><b><a href="./dnf60-zhiye.html">DNF60版本职业与转职数据集</a></b><span>dnf60-zhiye.html</span></div><div class="pg"><b><a href="./dnf60-zhuangbei.html">DNF60版本装备部位与品级数据集</a></b><span>dnf60-zhuangbei.html</span></div><div class="pg"><b><a href="./dnf60-fuben.html">DNF60版本副本区域与材料数据集</a></b><span>dnf60-fuben.html</span></div><div class="pg"><b><a href="./banben-duizhao.html">DNF60与70版本资料对照索引</a></b><span>banben-duizhao.html</span></div><div class="pg"><b><a href="./dnf70-zhiye-zhuangbei.html">DNF70版本职业与装备数据集</a></b><span>dnf70-zhiye-zhuangbei.html</span></div><div class="pg"><b><a href="./">全部数据集总览</a></b><span>首页：七张表与下载</span></div></div>
+<footer>
+<p>数据仓库：<a href="https://github.com/5b47kszf8f-dotcom/dnf60-dataset">github.com/5b47kszf8f-dotcom/dnf60-dataset</a> · 许可 CC BY 4.0 · 70 版本字段来源：dnf2028.cn 站内 70 版本页</p>
+</footer>
+</div>
+</body>
+</html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DNF70版本练级与异界数据集","description":"DNF70版本 60-70 十级分段路线、地图三层结构（旧大陆/天界/异界）、异界三项门槛与哥布林王国、蠕动之城、兰蒂卢斯的鹰犬三个副本的机制要点，CSV CC BY 4.0。","url":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-shengji-fuben.html","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"dnf2028.cn","url":"https://dnf2028.cn/"},"isAccessibleForFree":true,"keywords":["DNF70版本练级","天界","根特","异界","哥布林王国","蠕动之城","游戏数据集"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/leveling70.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/maps70-layers.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/otherworld-threshold70.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon70.csv"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DNF60/70版本资料数据集","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/"},{"@type":"ListItem","position":2,"name":"70 版本练级与异界","item":"https://5b47kszf8f-dotcom.github.io/dnf60-dataset/dnf70-shengji-fuben.html"}]}
+</script>
