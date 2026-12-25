@@ -94,6 +94,14 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
 </ul>
 </div>
 
+<h2>数据文件清单（v1.3）</h2>
+<ul>
+<li><a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-jiadian-yuanze.csv">dnf60-jiadian-yuanze.csv</a> — 60 版本加点原则与常见误区（7 条）</li>
+<li><a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-equip-source.csv">dnf60-equip-source.csv</a> — 装备获取途径与品级对应（6 条）</li>
+<li><a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-party-roles.csv">dnf60-party-roles.csv</a> — 组队分工五类角色（5 条）</li>
+<li><a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-dungeon-quyu.csv">dnf60-dungeon-quyu.csv</a> — 副本区域与推荐等级段（8 区域）</li>
+<li><a href="https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/datapackage.json">datapackage.json</a> — 数据集清单与字段说明（v1.3，2026-12-26）</li>
+</ul>
 <h2>说明</h2>
 <p>本数据集只收录「可枚举、可核对」的静态事实（职业、部位、品级、区域、材料），不含实时掉率、市场价格等易变数值——这类数值在不同服务器差异很大，写进数据集反而失真。发现错漏可在仓库提 Issue。</p>
 
@@ -112,14 +120,25 @@ footer{color:var(--dim);font-size:14px;margin-top:36px;border-top:1px solid var(
   "creator": {"@type": "Organization", "name": "dnf2028.cn", "url": "https://dnf2028.cn/"},
   "isAccessibleForFree": true,
   "keywords": ["DNF", "DNF60版本", "DNF70版本", "怀旧服", "游戏数据集"],
+  "version": "1.3",
+  "dateModified": "2026-12-26",
+  "isBasedOn": "https://github.com/5b47kszf8f-dotcom/dnf60-dataset",
+  "variableMeasured": ["职业转职", "装备部位", "装备品级", "装备获取途径", "副本区域", "组队分工", "加点原则", "材料用途"],
   "distribution": [
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs.csv"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon-regions.csv"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/jobs70.csv"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/leveling70.csv"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dungeon70.csv"}
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-jobs-zhuanzhi.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-equip-buwei.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-item-pinji.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-equip-source.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-jiadian-yuanze.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-party-roles.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf60-dungeon-quyu.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf70-jobs-juexing.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf70-leveling-luxian.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf70-otherworld-menkan.csv"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/5b47kszf8f-dotcom/dnf60-dataset/main/data/dnf70-dungeon-yijie.csv"}
   ]
 }
+</script>}
 </script>
 </body>
 </html>
