@@ -55,6 +55,9 @@
 | `data/dnf60-equip-buwei.csv` | 装备部位与可穿戴件数 | 9 部位 |
 | `data/dnf60-item-pinji.csv` | 装备品级（颜色）与获取方式 | 5 档 |
 | `data/dnf60-dungeon-quyu.csv` | 副本区域与推荐等级段 | 8 区域 |
+| `data/dnf60-jiadian-yuanze.csv` | 60 版本加点原则（技能点取舍、前置、洗点成本） | 7 条原则 |
+| `data/dnf60-equip-source.csv` | 装备获取途径与品级对应（掉落/任务/制作/交易/分解/活动） | 6 类途径 |
+| `data/dnf60-party-roles.csv` | 组队分工五类角色与职责 | 5 类角色 |
 | `data/dnf60-materials-cailiao.csv` | 常见材料与用途 | 8 条常用材料 |
 | `data/dnf70-jobs-juexing.csv` | 70 版五系 19 转职、觉醒名与甲种 | 19 条 |
 | `data/dnf70-equip-buwei.csv` | 70 版 9 部位的投入优先级与词条贡献 | 9 部位 |
